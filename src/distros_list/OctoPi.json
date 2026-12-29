@@ -1,0 +1,12 @@
+{
+    "path": [],
+    "os_list": [
+        {
+            "name": "OctoPi for Le Potato (Beta)",
+            "description": "OctoPrint for the Libre Computer Le Potato AML-S905X-CC, based on Debian 13",
+            "icon": "https://raw.githubusercontent.com/guysoft/OctoPi/devel/media/rpi-imager-OctoPi.png",
+            "website": "https://octoprint.org",
+            "subitems_url": "https://unofficialpi.org/rpi-imager/rpi-imager-octopi-lepotato.json"
+        }
+    ]
+}
